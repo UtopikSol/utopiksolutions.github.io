@@ -1,4 +1,4 @@
-# UtopikSolutions – Landing Site
+# Utopik Solutions – Landing Site
 
 Visit our website: https://utopiksolutions.github.io
 
