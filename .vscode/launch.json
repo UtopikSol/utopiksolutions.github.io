@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Jekyll Serve",
+      "type": "msedge",
+      "request": "launch",
+      "url": "http://localhost:4000",
+      "webRoot": "${workspaceFolder}",
+      "preLaunchTask": "Jekyll: Serve",
+      "postDebugTask": "Jekyll: Stop",
+      "skipFiles": ["<node_internals>/**"],
+      "presentation": {
+        "reveals": "always",
+        "echo": true
+      }
+    }
+  ]
+}

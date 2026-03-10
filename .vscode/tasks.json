@@ -1,0 +1,63 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Jekyll: Serve",
+      "type": "shell",
+      "isBackground": true,
+      "command": "bundle",
+      "args": ["exec", "jekyll", "serve", "--livereload"],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": {
+        "pattern": {
+          "regexp": "^.*$"
+        },
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": "^\\s*(Server|Auto).*?running",
+          "endsPattern": "^\\s*(Server|Auto).*?running"
+        }
+      },
+      "presentation": {
+        "reveal": "always",
+        "echo": true,
+        "focus": false,
+        "panel": "shared"
+      }
+    },
+    {
+      "label": "Jekyll: Stop",
+      "type": "shell",
+      "command": "pkill",
+      "args": ["-f", "jekyll serve"],
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "silent"
+      }
+    },
+    {
+      "label": "Jekyll: Build",
+      "type": "shell",
+      "command": "bundle",
+      "args": ["exec", "jekyll", "build"],
+      "group": "build",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always"
+      }
+    },
+    {
+      "label": "Bundle: Install",
+      "type": "shell",
+      "command": "bundle",
+      "args": ["install"],
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always"
+      }
+    }
+  ]
+}

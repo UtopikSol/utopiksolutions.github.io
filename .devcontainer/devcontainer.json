@@ -1,0 +1,33 @@
+{
+  "name": "UtopikSolutions Jekyll Dev",
+  "image": "mcr.microsoft.com/devcontainers/ruby:1-3.2-bullseye",
+  "features": {
+    "ghcr.io/devcontainers/features/git:1": {}
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "jekyll.jekyll-syntax",
+        "ms-vscode.makefile-tools",
+        "esbenp.prettier-vscode",
+        "ms-edgedevtools.vscode-edge-devtools"
+      ],
+      "settings": {
+        "terminal.integrated.defaultProfile.linux": "bash",
+        "[markdown]": {
+          "editor.formatOnSave": true,
+          "editor.defaultFormatter": "esbenp.prettier-vscode"
+        }
+      }
+    }
+  },
+  "postCreateCommand": "bundle install && echo '✅ Dev container ready! Run F5 to start Jekyll serve.'",
+  "remoteUser": "vscode",
+  "forwardPorts": [4000],
+  "portsAttributes": {
+    "4000": {
+      "label": "Jekyll Server",
+      "onAutoForward": "notify"
+    }
+  }
+}

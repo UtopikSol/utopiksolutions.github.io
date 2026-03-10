@@ -1,0 +1,32 @@
+<!-- Language Switcher
+     Usage: {% include language-switcher.html %}
+     
+     This component renders language links that:
+     - Detect the current page language
+     - Swap between /en/ and /fr/ URL paths  
+     - Show the current language as active with highlighting
+     - Include hreflang for SEO
+-->
+
+<nav class="language-switcher" role="navigation" aria-label="Language selection">
+  {% assign current_lang = page.lang | default: site.default_language %}
+  {% assign current_path = page.url | remove_first: '/' | split: '/' | last %}
+  
+  {% for lang in site.languages %}
+    {% if lang == current_lang %}
+      <span class="language-switcher__current" aria-current="page">
+        {{ lang | upcase }}
+      </span>
+    {% else %}
+      {% if lang == 'en' %}
+        {% assign other_url = '/' | append: current_path %}
+      {% else %}
+        {% assign other_url = '/' | append: lang | append: '/' | append: current_path %}
+      {% endif %}
+      
+      <a href="{{ other_url }}" class="language-switcher__link" hreflang="{{ lang }}" title="Switch to {{ lang | upcase }}">
+        {{ lang | upcase }}
+      </a>
+    {% endif %}
+  {% endfor %}
+</nav>

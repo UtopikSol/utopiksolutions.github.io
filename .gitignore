@@ -1,0 +1,49 @@
+# Jekyll
+_site/
+.jekyll-cache/
+.jekyll-metadata
+
+# Ruby & Bundler
+.bundle/
+vendor/
+Gemfile.lock
+*.gem
+
+# Development
+.DS_Store
+.env
+.env.local
+.env.*.local
+*.swp
+*.swo
+*~
+.vscode/settings.json
+
+# IDE
+.idea/
+*.sublime-project
+*.sublime-workspace
+.code-workspace
+
+# OS
+Thumbs.db
+desktop.ini
+
+# Node (if using any Node tooling)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build artifacts
+_drafts/
+.tmp/
+
+# Logs
+*.log
+
+# Dependency directories
+/.bundle/
+
+# Local testing
+.pytest_cache/
+__pycache__/

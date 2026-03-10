@@ -1,0 +1,60 @@
+# Jekyll Configuration for UtopikSolutions Multi-Language Site
+
+# Site settings
+title: UtopikSolutions
+description: Cloud, DevOps & IoT Solutions
+url: https://utopiksolutions.github.io
+baseurl: ""
+
+# Language settings
+languages:
+  - en
+  - fr
+default_language: en
+
+# Theme
+# remote_theme: "pages-themes/minimal@v0.2.0"
+
+# Plugins
+plugins:
+  - jekyll-feed
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+exclude:
+  - .git
+  - .gitignore
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - .DS_Store
+  - _drafts
+  - JEKYLL_I18N_GUIDE.md
+  - JEKYLL_SETUP.md
+
+# Collections for multi-language content
+collections:
+  pages_en:
+    output: true
+    permalink: /en/:slug/
+  pages_fr:
+    output: true
+    permalink: /fr/:slug/
+
+# Defaults
+defaults:
+  - scope:
+      path: "_pages_en"
+    values:
+      lang: en
+      layout: default
+  - scope:
+      path: "_pages_fr"
+    values:
+      lang: fr
+      layout: default
+
+# Keep GitHub Pages happy
+safe: false

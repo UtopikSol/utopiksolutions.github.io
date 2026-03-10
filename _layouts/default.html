@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="{{ page.lang | default: site.default_language }}">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <!-- SEO & Meta tags -->
+    <title>UtopikSolutions – Cloud, DevOps & IoT Solutions</title>
+    <meta
+      name="description"
+      content="Modern cloud architecture, DevOps, and smart-industry solutions. From cloud to edge - we build what's next."
+    />
+    <meta name="theme-color" content="#0A4CFF" />
+
+    <!-- Language alternate links for SEO -->
+    {% for lang in site.languages %} {% if lang == site.default_language %}
+    <link rel="alternate" hreflang="{{ lang }}" href="{{ site.url }}/" />
+    {% else %}
+    <link
+      rel="alternate"
+      hreflang="{{ lang }}"
+      href="{{ site.url }}/{{ lang }}/"
+    />
+    {% endif %} {% endfor %}
+    <link rel="canonical" href="{{ site.url }}{{ page.url }}" />
+
+    <!-- Open Graph / Social media -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="{{ site.url }}{{ page.url }}" />
+    <meta
+      property="og:title"
+      content="UtopikSolutions – Cloud, DevOps & IoT Solutions"
+    />
+    <meta
+      property="og:description"
+      content="Modern cloud architecture, DevOps, and smart-industry solutions."
+    />
+    <meta property="og:image" content="{{ site.url }}/assets/og-cover.svg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="{{ site.url }}{{ page.url }}" />
+    <meta
+      name="twitter:title"
+      content="UtopikSolutions – Cloud, DevOps & IoT Solutions"
+    />
+    <meta
+      name="twitter:description"
+      content="Modern cloud architecture, DevOps, and smart-industry solutions."
+    />
+    <meta name="twitter:image" content="{{ site.url }}/assets/og-cover.svg" />
+
+    <!-- Structured data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "UtopikSolutions",
+        "description": "Technology consulting firm specializing in cloud architecture, DevOps, and smart-industry innovation.",
+        "url": "{{ site.url }}",
+        "logo": "{{ site.url }}/assets/logo-mark.svg",
+        "sameAs": [
+          "https://linkedin.com/company/utopiksolutions",
+          "https://github.com/utopiksolutions"
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "Sales",
+          "email": "hello@utopiksolutions.com"
+        }
+      }
+    </script>
+
+    <!-- Favicon -->
+    <!-- <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect fill='%230A4CFF' width='100' height='100'/%3E%3Ctext x='50' y='70' font-size='60' font-weight='bold' fill='%23FFFFFF' text-anchor='middle'%3EU%3C/text%3E%3C/svg%3E"
+    /> -->
+    <link
+      rel="icon"
+      type="image/png"
+      href="{{ site.baseurl }}/assets/logo.png"
+    />
+
+    <!-- Fonts from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap"
+      rel="preload"
+      as="style"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="{{ site.baseurl }}/assets/styles.css" />
+  </head>
+  <body>
+    <!-- Skip to main content link (accessibility) -->
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+    <!-- Navigation (sticky) -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <div class="navbar__container">
+        <!-- Logo mark -->
+        <div class="navbar__logo">
+          <img
+            src="{{ site.baseurl }}/assets/logo.png"
+            alt="UtopikSolutions logo"
+          />
+          <!-- <svg viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+            <rect fill="currentColor" width="100" height="100" rx="4" />
+            <text
+              x="50"
+              y="70"
+              font-size="60"
+              font-weight="bold"
+              fill="white"
+              text-anchor="middle"
+            >
+              U
+            </text>
+          </svg> -->
+          <span class="navbar__brand">UtopikSolutions</span>
+        </div>
+
+        <!-- Mobile menu toggle -->
+        <button
+          class="navbar__toggle"
+          id="nav-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <!-- Navigation links -->
+        <ul class="navbar__menu" id="nav-menu">
+          <li>
+            <a href="#about" class="navbar__link"
+              >{{ site.data.translations.nav.about[page.lang] }}</a
+            >
+          </li>
+          <li>
+            <a href="#services" class="navbar__link"
+              >{{ site.data.translations.nav.services[page.lang] }}</a
+            >
+          </li>
+          <li>
+            <a href="#contact" class="navbar__link"
+              >{{ site.data.translations.nav.contact[page.lang] }}</a
+            >
+          </li>
+        </ul>
+
+        <!-- CTA + Theme toggle + Language switcher -->
+        <div class="navbar__actions">
+          <!-- Language Switcher (inline) -->
+          <nav
+            class="language-switcher"
+            role="navigation"
+            aria-label="Language selection"
+          >
+            {% assign current_lang = page.lang | default: site.default_language
+            %} {% assign current_path = page.url | remove_first: '/' | split:
+            '/' | last %} {% for lang in site.languages %} {% if lang ==
+            current_lang %}
+            <span class="language-switcher__current" aria-current="page">
+              {{ lang | upcase }}
+            </span>
+            {% else %} {% if lang == 'en' %} {% assign other_url = '/' | append:
+            current_path %} {% else %} {% assign other_url = '/' | append: lang
+            | append: '/' | append: current_path %} {% endif %}
+
+            <a
+              href="{{ other_url }}"
+              class="language-switcher__link"
+              hreflang="{{ lang }}"
+              title="Switch to {{ lang | upcase }}"
+            >
+              {{ lang | upcase }}
+            </a>
+            {% endif %} {% endfor %}
+          </nav>
+
+          <!-- Theme toggle -->
+          <button
+            class="theme-toggle"
+            id="theme-toggle"
+            aria-label="Toggle dark mode"
+          >
+            <svg
+              class="theme-toggle__sun"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <circle cx="12" cy="12" r="5" />
+              <line x1="12" y1="1" x2="12" y2="3" />
+              <line x1="12" y1="21" x2="12" y2="23" />
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+              <line x1="1" y1="12" x2="3" y2="12" />
+              <line x1="21" y1="12" x2="23" y2="12" />
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+            </svg>
+            <svg
+              class="theme-toggle__moon"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+          </button>
+          <a href="#contact" class="btn btn--primary navbar__cta"
+            >{{ site.data.translations.cta.book_call[page.lang] }}</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <!-- Main content -->
+    <main id="main">{{ content }}</main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+      <div class="container">
+        <div class="footer__content">
+          <div class="footer__section">
+            <h4>UtopikSolutions</h4>
+            <p>
+              Technology consulting for modern cloud, DevOps, and smart-industry
+              solutions.
+            </p>
+          </div>
+          <div class="footer__section">
+            <h4>{{ site.data.translations.footer.home[page.lang] }}</h4>
+            <ul>
+              <li>
+                <a href="/"
+                  >{{ site.data.translations.footer.home[page.lang] }}</a
+                >
+              </li>
+              <li>
+                <a href="#about"
+                  >{{ site.data.translations.nav.about[page.lang] }}</a
+                >
+              </li>
+              <li>
+                <a href="#services"
+                  >{{ site.data.translations.nav.services[page.lang] }}</a
+                >
+              </li>
+              <li>
+                <a href="#contact"
+                  >{{ site.data.translations.nav.contact[page.lang] }}</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="footer__section">
+            <h4>Legal</h4>
+            <ul>
+              <li>
+                <a href="/privacy.html"
+                  >{{ site.data.translations.footer.privacy[page.lang] }}</a
+                >
+              </li>
+              <li>
+                <a href="/terms.html"
+                  >{{ site.data.translations.footer.terms[page.lang] }}</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <p>
+            &copy; 2024–2025 UtopikSolutions. {{ "footer.copyright" | translate
+            }}
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Main JavaScript -->
+    <script src="{{ site.baseurl }}/assets/main.js" defer></script>
+  </body>
+</html>

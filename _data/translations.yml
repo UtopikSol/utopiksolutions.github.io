@@ -1,0 +1,244 @@
+# UtopikSolutions Translations
+# Format: key -> { en: 'English text', fr: 'French text' }
+
+nav:
+  about:
+    en: 'About'
+    fr: 'À Propos'
+  services:
+    en: 'Services'
+    fr: 'Services'
+  industries:
+    en: 'Industries'
+    fr: 'Secteurs'
+  approach:
+    en: 'Approach'
+    fr: 'Approche'
+  highlights:
+    en: 'Why Us'
+    fr: 'Pourquoi Nous'
+  contact:
+    en: 'Contact'
+    fr: 'Contact'
+
+cta:
+  book_call:
+    en: 'Book a call'
+    fr: 'Réserver un appel'
+  explore:
+    en: 'Explore services'
+    fr: 'Explorer les services'
+  contact_us:
+    en: 'Contact us'
+    fr: 'Nous contacter'
+
+hero:
+  title:
+    en: 'The Future of Cloud, DevOps & Smart Industry'
+    fr: 'L''Avenir du Cloud, DevOps & Industrie Intelligente'
+  subtitle:
+    en: 'Enterprise-grade architecture, from cloud to edge. Modern, scalable, secure. Built for tomorrow, deployed today.'
+    fr: 'Architecture de classe entreprise, du cloud à l''edge. Moderne, évolutive, sécurisée. Construite pour demain, déployée aujourd''hui.'
+  tagline:
+    en: 'From visionary tech to intelligent infrastructure'
+    fr: 'De la technologie visionnaire à l''infrastructure intelligente'
+
+about:
+  title:
+    en: 'Pioneering Digital Modernization'
+    fr: 'Pionniers de la Modernisation Numérique'
+  description_en:
+    en: 'UtopikSolutions is your trusted partner for cutting-edge cloud architecture, intelligent DevOps automation, and Industry 4.0 innovation. We transform legacy systems into high-performance, scalable platforms powered by cloud-native design, microservices, IoT, and edge computing. Your digital revolution starts here.'
+    fr: 'UtopikSolutions est votre partenaire de confiance pour l''architecture cloud de pointe, l''automatisation DevOps intelligente et l''innovation de l''Industrie 4.0. Nous transformons les systèmes hérités en plateformes haute performance et évolutives alimentées par la conception cloud-native, les microservices, l''IoT et l''edge computing. Votre révolution numérique commence ici.'
+
+services:
+  title:
+    en: 'Next-Generation Solutions'
+    fr: 'Solutions de Nouvelle Génération'
+  subtitle:
+    en: 'Futuristic engineering from strategy to production'
+    fr: 'Ingénierie futuriste de la stratégie à la production'
+  cloud:
+    title:
+      en: 'Cloud Architecture & Modernization'
+      fr: 'Architecture Cloud & Modernisation'
+    description:
+      en: 'AWS, Azure, and multi-cloud ecosystems. Infrastructure as Code, governance frameworks, cost intelligence, and zero-downtime migrations.'
+      fr: 'Écosystèmes AWS, Azure et multi-cloud. Infrastructure as Code, frameworks de gouvernance, intelligence des coûts et migrations sans interruption.'
+  devops:
+    title:
+      en: 'DevOps & Continuous Automation'
+      fr: 'DevOps & Automatisation Continue'
+    description:
+      en: 'Kubernetes, Docker, and intelligent CI/CD pipelines. Accelerate deployments, reduce friction, and achieve enterprise reliability at startup speed.'
+      fr: 'Kubernetes, Docker et pipelines CI/CD intelligents. Accélérez les déploiements, réduisez les frictions et atteignez la fiabilité d''entreprise à la vitesse d''une startup.'
+  iot:
+    title:
+      en: 'Smart Industry & Edge Computing'
+      fr: 'Industrie Intelligente & Edge Computing'
+    description:
+      en: 'IoT sensors, real-time analytics, and intelligent edge deployments. Enable distributed intelligence and Industry 4.0 transformation.'
+      fr: 'Capteurs IoT, analytique en temps réel et déploiements edge intelligents. Activez l''intelligence distribuée et la transformation de l''Industrie 4.0.'
+  microservices:
+    title:
+      en: 'Microservices & Cloud-Native Design'
+      fr: 'Microservices & Conception Cloud-Native'
+    description:
+      en: 'Service mesh architectures, event-driven design, and API-first platforms. Scale intelligently, innovate rapidly, fail gracefully.'
+      fr: 'Architectures service mesh, conception orientée événements et plateformes API-first. Scalabilité intelligente, innovation rapide, défaillance élégante.'
+  transformation:
+    title:
+      en: 'Digital Transformation Strategy'
+      fr: 'Stratégie de Transformation Numérique'
+    description:
+      en: 'Vision, roadmaps, and organizational change. We guide your journey to becoming a technology-driven, innovation-focused enterprise.'
+      fr: 'Vision, feuilles de route et changement organisationnel. Nous guidons votre voyage vers une entreprise orientée technologie et innovation.'
+  automation:
+    title:
+      en: 'Intelligent Automation'
+      fr: 'Automatisation Intelligente'
+    description:
+      en: 'Power Automate, Logic Apps, and RPA. Eliminate manual work, reduce errors, and unlock human potential for strategic innovation.'
+      fr: 'Power Automate, Logic Apps et RPA. Éliminez le travail manuel, réduisez les erreurs et libérez le potentiel humain pour l''innovation stratégique.'
+
+industries:
+  title:
+    en: 'Industries & Market Leadership'
+    fr: 'Secteurs & Leadership de Marché'
+  subtitle:
+    en: 'Proven expertise across sectors, ready for your next challenge'
+    fr: 'Expertise éprouvée dans tous les secteurs, prête pour votre prochain défi'
+  education:
+    title:
+      en: 'Education & EdTech'
+      fr: 'Éducation & EdTech'
+    description:
+      en: 'Secure, scalable learning platforms. Hybrid learning at scale. Student data protection and compliance.'
+      fr: 'Plateformes d''apprentissage sécurisées et évolutives. Apprentissage hybride à l''échelle. Protection et conformité des données étudiantes.'
+  manufacturing:
+    title:
+      en: 'Manufacturing & Industry 4.0'
+      fr: 'Fabrication & Industrie 4.0'
+    description:
+      en: 'Connected equipment, predictive analytics, smart production. Real-time visibility from sensors to cloud.'
+      fr: 'Équipements connectés, analytique prédictive, production intelligente. Visibilité en temps réel des capteurs au cloud.'
+  government:
+    title:
+      en: 'Public Sector & Government'
+      fr: 'Secteur Public & Gouvernement'
+    description:
+      en: 'Compliant digital services, citizen-first platforms, secure data stewardship.'
+      fr: 'Services numériques conformes, plateformes centrées sur le citoyen, gestion sécurisée des données.'
+  smb:
+    title:
+      en: 'Growth & Enterprise Tech'
+      fr: 'Croissance & Technologie Entreprise'
+    description:
+      en: 'Cost-effective cloud adoption, rapid scaling, DevOps culture. Zero to hyperscale.'
+      fr: 'Adoption cloud rentable, mise à l''échelle rapide, culture DevOps. De zéro à hyperscale.'
+
+approach:
+  title:
+    en: 'Our Approach'
+    fr: 'Notre Approche'
+  subtitle:
+    en: 'Four steps to transformation'
+    fr: 'Quatre étapes vers la transformation'
+  discover:
+    title:
+      en: 'Discover'
+      fr: 'Découvrir'
+    description:
+      en: 'Understand your goals, constraints, and technical landscape. We assess your current state and identify opportunities.'
+      fr: 'Comprenez vos objectifs, contraintes et paysage technologique. Nous évaluons votre état actuel et identifions les opportunités.'
+  design:
+    title:
+      en: 'Design'
+      fr: 'Concevoir'
+    description:
+      en: 'Create a tailored architecture and roadmap. Define standards, governance, and integration points.'
+      fr: 'Créez une architecture et une feuille de route personnalisées. Définissez les normes, la gouvernance et les points d''intégration.'
+  build:
+    title:
+      en: 'Build'
+      fr: 'Construire'
+    description:
+      en: 'Implement cloud infrastructure, automate pipelines, and integrate systems. Hands-on delivery with your team.'
+      fr: 'Implémentez l''infrastructure cloud, automatisez les pipelines et intégrez les systèmes. Livraison pratique avec votre équipe.'
+  operate:
+    title:
+      en: 'Operate & Optimize'
+      fr: 'Exploiter & Optimiser'
+    description:
+      en: 'Monitor, troubleshoot, and refine. Continuous improvement, cost optimization, and knowledge transfer.'
+      fr: 'Surveillez, dépannez et affinez. Amélioration continue, optimisation des coûts et transfert de connaissances.'
+
+highlights:
+  title:
+    en: 'Why UtopikSolutions'
+    fr: 'Pourquoi UtopikSolutions'
+  experience:
+    title:
+      en: 'Enterprise Expertise'
+      fr: 'Expertise Entreprise'
+    description:
+      en: 'Proven across Fortune 500 enterprises. Cloud-native, modern tech stack, cutting-edge innovation.'
+      fr: 'Éprouvé auprès des entreprises Fortune 500. Stack technologique cloud-native et moderne, innovation de pointe.'
+  training:
+    title:
+      en: 'Team Empowerment'
+      fr: 'Autonomisation de l''Équipe'
+    description:
+      en: 'Hands-on workshops and mentorship. Transfer knowledge, build confidence, enable innovation.'
+      fr: 'Ateliers pratiques et mentorat. Transférez les connaissances, renforcez la confiance, favoriquez l''innovation.'
+  security:
+    title:
+      en: 'Security-First Architecture'
+      fr: 'Architecture Sécurité-D''Abord'
+    description:
+      en: 'Zero-trust design, compliance by default, threat modeling from day one.'
+      fr: 'Architecture zéro-confiance, conformité par défaut, modélisation des menaces dès le départ.'
+  bilingual:
+    title:
+      en: 'Global & Local'
+      fr: 'Global & Local'
+    description:
+      en: 'French & English expertise. Seamless communication, cultural alignment, local presence.'
+      fr: 'Expertise français et anglais. Communication transparente, alignement culturel, présence locale.'
+
+contact:
+  title:
+    en: 'Let''s Build the Future Together'
+    fr: 'Construisons l''Avenir Ensemble'
+  subtitle:
+    en: 'Ready to transform? Let''s discuss your vision and next steps.'
+    fr: 'Prêt à transformer ? Parlons de votre vision et de vos prochaines étapes.'
+  form_name:
+    en: 'Your Name'
+    fr: 'Votre Nom'
+  form_email:
+    en: 'Work Email'
+    fr: 'E-mail Professionnel'
+  form_company:
+    en: 'Organization'
+    fr: 'Organisation'
+  form_message:
+    en: 'Tell us about your project'
+    fr: 'Parlez-nous de votre projet'
+  form_submit:
+    en: 'Start Conversation'
+    fr: 'Démarrer une Conversation'
+
+footer:
+  copyright:
+    en: 'All rights reserved.'
+    fr: 'Tous droits réservés.'
+  home:
+    en: 'Home'
+    fr: 'Accueil'
+  privacy:
+    en: 'Privacy Policy'
+    fr: 'Politique de Confidentialité'
+  terms:
+    en: 'Terms of Service'
+    fr: 'Conditions de Service'
